@@ -1,2 +1,1 @@
-# gpt-workspace
-GPT 专用工作空间
+GPT 专用工作空间\n\n此仓库与配套令牌只给 GPT 使用，用于 IPA/APK 构建。\n
